@@ -129,7 +129,8 @@ struct RuleCheckView: View {
     }
 
     private func simulate() -> RuleCheckResult {
-        guard let scenario = model.scenario(withID: model.selectedScenarioID) else {
+        guard let scenarioID = model.selectedScenarioID,
+              let scenario = model.scenario(withID: scenarioID) else {
             return RuleCheckResult(title: "请选择场景", detail: "选择一个已保存的场景来模拟规则。", bullets: [], icon: "questionmark.circle", color: .gray)
         }
 
