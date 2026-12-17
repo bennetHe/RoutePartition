@@ -21,7 +21,7 @@ final class TransparentProxyProvider: NETransparentProxyProvider {
 
     private let pathMonitorQueue = DispatchQueue(label: "com.routebarpro.mac.extension.path")
     private let pathLock = NSLock()
-    private var currentPath: NWPath?
+    private var currentPath: Network.NWPath?
     private var pathMonitor: NWPathMonitor?
 
     // MARK: - Provider lifecycle
