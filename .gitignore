@@ -1,0 +1,8 @@
+.DS_Store
+build/
+DerivedData/
+xcuserdata/
+*.xcuserstate
+*.xcworkspace/xcuserdata/
+RouteBarPro.xcodeproj/project.xcworkspace/xcuserdata/
+RouteBarPro.xcodeproj/xcuserdata/
